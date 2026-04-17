@@ -1,0 +1,7 @@
+{
+  "scenario_key": "software_developer_2026",
+  "job_title": "Software Developer",
+  "required_skills": ["PHP", "Symfony", "SQL", "REST"],
+  "preferred_skills": ["Docker", "AWS", "PHPUnit", "JavaScript", "React"],
+  "summary": "Screen candidates for a backend-oriented software developer role with strong PHP and Symfony experience."
+}

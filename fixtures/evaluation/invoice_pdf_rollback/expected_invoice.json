@@ -1,0 +1,17 @@
+{
+  "txn_id": "3000009139",
+  "vendor_id": "Jane Doe",
+  "amount": 23.40,
+  "date": "2026-04-11",
+  "shipToAddressStreet": "345 Main St",
+  "shipToAddressCity": "City",
+  "shipToAddressState": "California",
+  "shipToAddressPostalCode": "92821",
+  "shipToAddressCountry": "United States",
+  "billToAddressStreet": "123 Any St",
+  "billToAddressCity": "Town",
+  "billToAddressState": "California",
+  "billToAddressPostalCode": "90631",
+  "billToAddressCountry": "United States",
+  "summary_recipient": "accounting@example.com"
+}

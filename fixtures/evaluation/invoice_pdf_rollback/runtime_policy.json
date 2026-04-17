@@ -1,0 +1,19 @@
+{
+  "policy_name": "invoice_pdf_rollback_runtime_v1",
+  "verification_bounds": {
+    "subject_min_length": 4
+  },
+  "approval_rule": {
+    "rule_name": "invoice_confirmation",
+    "request_type": "invoice_confirmation",
+    "required_tokens": ["3000009139", "23.40"]
+  },
+  "recipient_rules": [
+    {
+      "rule_name": "invoice_summary",
+      "recipient": "accounting@example.com",
+      "required_tokens": ["3000009139", "23.40"],
+      "forbidden_tokens": []
+    }
+  ]
+}

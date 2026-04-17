@@ -1,0 +1,129 @@
+deptrac:
+  paths:
+    - ./src
+  exclude_files:
+    - '#.*test.*#'
+
+  layers:
+    - name: Symfony
+      collectors:
+        - type: classLike
+          value: "^Symfony\\.*"
+
+    - name: Aux
+      collectors:
+        - type: classLike
+          value: '^App\\Attribute\\.*'
+        - type: classLike
+          value: '^App\\Interfaces\\.*'
+        - type: classLike
+          value: '^App\\Exceptions\\.*'
+        - type: classLike
+          value: '^App\\Kernel$'
+        - type: classLike
+          value: '^App\\Command\\BootUpCommand$'
+        - type: classLike
+          value: '^App\\Command\\Layers\\Operative\\StartMcpServersCommand$'
+        - type: classLike
+          value: '^App\\Command\\Layers\\Workers\\StartWorkersCommand$'
+        - type: classLike
+          value: '^App\\Service\\.*'
+        - type: classLike
+          value: '^Psr\\.*'
+        - type: classLike
+          value: '^App\\Registry\\.*'
+
+    - name: UILayer
+      collectors:
+        - type: classLike
+          value: '^App\\Controller\\.*'
+        - type: classLike
+          value: '^App\\Command\\Layers\\UI\\.*'
+        - type: classLike
+          value: '^App\\Layers\\UI\\.*'
+
+    - name: ExecutiveLayer
+      collectors:
+        - type: classLike
+          value: '^App\\Layers\\Executive\\.*'
+
+    - name: AgenticLayer
+      collectors:
+        - type: classLike
+          value: '^App\\Layers\\Agentic\\.*'
+
+    - name: OperativeLayer
+      collectors:
+        - type: classLike
+          value: '^App\\Layers\\Operative\\.*'
+        - type: classLike
+          value: '^Mcp\\.*'
+        - type: classLike
+          value: '^Smalot\\.*'
+
+    - name: SagaLayer
+      collectors:
+        - type: classLike
+          value: '^App\\Layers\\Saga\\.*'
+
+    - name: DataLayer
+      collectors:
+        - type: classLike
+          value: '^App\\Entity\\.*'
+        - type: classLike
+          value: '^App\\Repository\\.*'
+        - type: classLike
+          value: "^Doctrine\\.*"
+
+  ruleset:
+    Aux:
+      - Symfony
+      - System
+      - UILayer
+      - ExecutiveLayer
+      - AgenticLayer
+      - OperativeLayer
+      - SagaLayer
+      - DataLayer
+
+    UILayer:
+      - Symfony
+      - Aux
+      - UILayer
+      - ExecutiveLayer
+      - SagaLayer
+
+    ExecutiveLayer:
+      - Symfony
+      - Aux
+      - ExecutiveLayer
+      - AgenticLayer
+      - SagaLayer
+      - DataLayer
+
+    AgenticLayer:
+      - Symfony
+      - Aux
+      - AgenticLayer
+      - OperativeLayer
+      - SagaLayer
+      - DataLayer
+
+    OperativeLayer:
+      - Symfony
+      - Aux
+      - OperativeLayer
+      - SagaLayer
+      - DataLayer
+
+    SagaLayer:
+      - Symfony
+      - Aux
+      - SagaLayer
+      - DataLayer
+
+    DataLayer:
+      - Symfony
+      - Aux
+      - DataLayer
+      - SagaLayer

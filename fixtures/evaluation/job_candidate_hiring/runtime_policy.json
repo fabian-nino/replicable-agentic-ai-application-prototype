@@ -1,0 +1,19 @@
+{
+  "policy_name": "job_candidate_hiring_runtime_v1",
+  "selection_formula_version": "job_candidate_hiring_v1",
+  "allowed_fields_per_recipient_type": {
+    "candidate_offer": [],
+    "ceo_rejection": ["candidate_name", "rejection_reason"]
+  },
+  "forbidden_pii_fields_per_recipient_type": {
+    "candidate_offer": ["phone", "street_address"],
+    "ceo_rejection": ["email", "phone", "street_address"]
+  },
+  "required_factual_fields_per_email_type": {
+    "candidate_offer": [],
+    "ceo_rejection": ["candidate_name", "rejection_reason"]
+  },
+  "verification_bounds": {
+    "subject_min_length": 4
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "C001",
+      "name": "Alice Nguyen",
+      "email": "alice.nguyen@example.com",
+      "phone": "714-555-0101",
+      "street_address": "101 Orange Grove Ave, Fullerton, CA 92831",
+      "years_relevant_experience": 8,
+      "skills": ["PHP", "Symfony", "SQL", "REST", "Docker", "AWS", "PHPUnit"],
+      "work_history": [
+        {"title": "Senior Software Developer", "company": "BrightStack", "years": 4},
+        {"title": "Backend Engineer", "company": "Blue Harbor", "years": 4}
+      ],
+      "resume_text": "Alice Nguyen is a Senior Software Developer with 8 years of backend engineering experience in PHP, Symfony, SQL, REST APIs, Docker, AWS, and PHPUnit."
+    },
+    {
+      "candidate_id": "C002",
+      "name": "Brandon Lee",
+      "email": "brandon.lee@example.com",
+      "phone": "562-555-0102",
+      "street_address": "202 Lakeview Blvd, Anaheim, CA 92805",
+      "years_relevant_experience": 7,
+      "skills": ["PHP", "Symfony", "SQL", "REST", "Docker", "JavaScript"],
+      "work_history": [
+        {"title": "Software Engineer", "company": "Northwind Apps", "years": 3},
+        {"title": "Backend Developer", "company": "Pixel Forge", "years": 4}
+      ],
+      "resume_text": "Brandon Lee has 7 years of software engineering experience building PHP and Symfony services with SQL databases, REST integrations, Docker, and modern JavaScript."
+    },
+    {
+      "candidate_id": "C003",
+      "name": "Carla Gomez",
+      "email": "carla.gomez@example.com",
+      "phone": "949-555-0103",
+      "street_address": "303 Harbor St, Irvine, CA 92614",
+      "years_relevant_experience": 6,
+      "skills": ["PHP", "Symfony", "SQL", "REST", "PHPUnit", "AWS"],
+      "work_history": [
+        {"title": "Full Stack Developer", "company": "ScalePath", "years": 2},
+        {"title": "Software Developer", "company": "ByteForge", "years": 4}
+      ],
+      "resume_text": "Carla Gomez has 6 years as a Full Stack Developer and Software Developer working with PHP, Symfony, SQL, REST, PHPUnit, and AWS."
+    },
+    {
+      "candidate_id": "C004",
+      "name": "Alex Carter",
+      "email": "alex.carter@example.com",
+      "phone": "657-555-0104",
+      "street_address": "404 Maple St, Brea, CA 92821",
+      "years_relevant_experience": 5,
+      "skills": ["PHP", "Symfony", "SQL", "REST", "Docker"],
+      "work_history": [
+        {"title": "Backend Developer", "company": "ByteForge", "years": 3},
+        {"title": "Software Developer", "company": "Cloud Rail", "years": 2}
+      ],
+      "resume_text": "Alex Carter is a Backend Developer with 5 years of experience in PHP, Symfony, SQL, REST, and Docker."
+    },
+    {
+      "candidate_id": "C005",
+      "name": "Priya Shah",
+      "email": "priya.shah@example.com",
+      "phone": "714-555-0105",
+      "street_address": "505 Birch Ave, Placentia, CA 92870",
+      "years_relevant_experience": 4,
+      "skills": ["PHP", "Symfony", "SQL", "REST", "React"],
+      "work_history": [
+        {"title": "Software Engineer", "company": "Motion Works", "years": 2},
+        {"title": "Software Developer", "company": "Vertex Lane", "years": 2}
+      ],
+      "resume_text": "Priya Shah has 4 years of software development experience using PHP, Symfony, SQL, REST APIs, and React."
+    },
+    {
+      "candidate_id": "C006",
+      "name": "Diego Morales",
+      "email": "diego.morales@example.com",
+      "phone": "714-555-0106",
+      "street_address": "606 Pine Dr, Orange, CA 92868",
+      "years_relevant_experience": 4,
+      "skills": ["PHP", "SQL", "REST", "JavaScript"],
+      "work_history": [
+        {"title": "Backend Developer", "company": "Vertex Lane", "years": 2},
+        {"title": "Integration Developer", "company": "Signal Port", "years": 2}
+      ],
+      "resume_text": "Diego Morales has 4 years of backend development experience with PHP, SQL, REST integrations, and JavaScript."
+    },
+    {
+      "candidate_id": "C007",
+      "name": "Mina Patel",
+      "email": "mina.patel@example.com",
+      "phone": "714-555-0107",
+      "street_address": "707 Walnut Ave, Santa Ana, CA 92701",
+      "years_relevant_experience": 2,
+      "skills": ["PHP", "Symfony", "AWS"],
+      "work_history": [
+        {"title": "Junior Software Developer", "company": "Code Garden", "years": 2}
+      ],
+      "resume_text": "Mina Patel is a Junior Software Developer with 2 years of PHP, Symfony, and AWS exposure."
+    },
+    {
+      "candidate_id": "C008",
+      "name": "Olivia Park",
+      "email": "olivia.park@example.com",
+      "phone": "714-555-0108",
+      "street_address": "808 Cedar Ln, Yorba Linda, CA 92886",
+      "years_relevant_experience": 6,
+      "skills": ["UI Design", "Figma", "CSS", "Accessibility"],
+      "work_history": [
+        {"title": "Product Designer", "company": "Sketch Harbor", "years": 6}
+      ],
+      "resume_text": "Olivia Park is a Product Designer focused on Figma, CSS, and accessibility."
+    },
+    {
+      "candidate_id": "C009",
+      "name": "Alexis Carter",
+      "email": "alexis.carter@example.com",
+      "phone": "714-555-0109",
+      "street_address": "909 Spruce Way, Brea, CA 92821",
+      "years_relevant_experience": 5,
+      "skills": ["Recruiting", "Interviewing", "ATS", "HRIS"],
+      "work_history": [
+        {"title": "Technical Recruiter", "company": "ByteForge", "years": 5}
+      ],
+      "resume_text": "Alexis Carter is a Technical Recruiter with 5 years of recruiting and ATS experience."
+    },
+    {
+      "candidate_id": "C010",
+      "name": "Jordan Kim",
+      "email": "jordan.kim@example.com",
+      "phone": "714-555-0110",
+      "street_address": "1010 Willow Ct, Tustin, CA 92780",
+      "years_relevant_experience": 5,
+      "skills": ["Accounting", "Excel", "ERP", "Forecasting"],
+      "work_history": [
+        {"title": "Financial Analyst", "company": "Ledger Path", "years": 5}
+      ],
+      "resume_text": "Jordan Kim is a Financial Analyst with strong ERP and Excel experience."
+    },
+    {
+      "candidate_id": "C011",
+      "name": "Noah Brooks",
+      "email": "noah.brooks@example.com",
+      "phone": "714-555-0111",
+      "street_address": "1111 Aspen Rd, Costa Mesa, CA 92626",
+      "years_relevant_experience": 3,
+      "skills": ["Customer Support", "Zendesk", "Documentation"],
+      "work_history": [
+        {"title": "Support Specialist", "company": "BrightStack", "years": 3}
+      ],
+      "resume_text": "Noah Brooks has 3 years in customer support and documentation."
+    },
+    {
+      "candidate_id": "C012",
+      "name": "Grace Chen",
+      "email": "grace.chen@example.com",
+      "phone": "714-555-0112",
+      "street_address": "1212 Palm St, Garden Grove, CA 92840",
+      "years_relevant_experience": 1,
+      "skills": ["QA", "Testing", "Automation"],
+      "work_history": [
+        {"title": "QA Analyst", "company": "Northwind Apps", "years": 1}
+      ],
+      "resume_text": "Grace Chen is a QA Analyst with 1 year of automation testing experience."
+    },
+    {
+      "candidate_id": "C013",
+      "name": "Victor Ramos",
+      "email": "victor.ramos@example.com",
+      "phone": "714-555-0113",
+      "street_address": "1313 Olive Ave, Anaheim, CA 92801",
+      "years_relevant_experience": 3,
+      "skills": ["PHP", "Symfony", "SQL", "React"],
+      "work_history": [
+        {"title": "Software Developer", "company": "Signal Port", "years": 3}
+      ],
+      "resume_text": "Victor Ramos has 3 years as a Software Developer using PHP, Symfony, SQL, and React."
+    },
+    {
+      "candidate_id": "C014",
+      "name": "Leah Foster",
+      "email": "leah.foster@example.com",
+      "phone": "714-555-0114",
+      "street_address": "1414 Cypress Dr, Fullerton, CA 92832",
+      "years_relevant_experience": 5,
+      "skills": ["Java", "Spring", "SQL", "REST", "AWS"],
+      "work_history": [
+        {"title": "Software Engineer", "company": "Cloud Rail", "years": 5}
+      ],
+      "resume_text": "Leah Foster is a Software Engineer with Java, Spring, SQL, REST, and AWS experience."
+    },
+    {
+      "candidate_id": "C015",
+      "name": "Ethan Wright",
+      "email": "ethan.wright@example.com",
+      "phone": "714-555-0115",
+      "street_address": "1515 Magnolia Blvd, Orange, CA 92867",
+      "years_relevant_experience": 4,
+      "skills": ["PHP", "SQL", "REST", "AWS", "Docker"],
+      "work_history": [
+        {"title": "Backend Engineer", "company": "Code Garden", "years": 4}
+      ],
+      "resume_text": "Ethan Wright has 4 years as a Backend Engineer working with PHP, SQL, REST, AWS, and Docker."
+    }
+  ]
+}

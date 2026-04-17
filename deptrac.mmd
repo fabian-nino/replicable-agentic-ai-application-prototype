@@ -1,0 +1,17 @@
+flowchart TD;
+    Aux -->|5| SagaLayer;
+    Aux -->|2| OperativeLayer;
+    Aux -->|3| AgenticLayer;
+    UILayer -->|7| ExecutiveLayer;
+    UILayer -->|22| Aux;
+    DataLayer -->|13| Aux;
+    DataLayer -->|4| SagaLayer;
+    AgenticLayer -->|123| Aux;
+    AgenticLayer -->|57| SagaLayer;
+    ExecutiveLayer -->|21| Aux;
+    ExecutiveLayer -->|2| AgenticLayer;
+    ExecutiveLayer -->|15| SagaLayer;
+    OperativeLayer -->|147| Aux;
+    OperativeLayer -->|102| SagaLayer;
+    SagaLayer -->|25| DataLayer;
+    SagaLayer -->|46| Aux;

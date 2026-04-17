@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../vendor/symfony/dependency-injection/Loader/schema/services.schema.json
+
+# This file is the entry point to configure your own services.
+# Files in the packages/ subdirectory configure your dependencies.
+# See also https://symfony.com/doc/current/service_container/import.html
+
+# Put parameters here that don't need to change on each machine where the app is deployed
+# https://symfony.com/doc/current/best_practices.html#use-parameters-for-application-configuration
+parameters:
+    app.llm_endpoint_default: 'http://localhost:11434/api/chat'
+    app.supervisor_model_default: 'gemma4'
+    app.worker_model_default: 'gemma4'
+    app.llm_endpoint: '%env(default:app.llm_endpoint_default:LLM_ENDPOINT)%'
+    app.supervisor_model: '%env(default:app.supervisor_model_default:SUPERVISOR_MODEL)%'
+    app.worker_model: '%env(default:app.worker_model_default:WORKER_MODEL)%'
+
+services:
+    # default configuration for services in *this* file
+    _defaults:
+        autowire: true      # Automatically injects dependencies in your services.
+        autoconfigure: true # Automatically registers your services as commands, event subscribers, etc.
+
+    # makes classes in src/ available to be used as services
+    # this creates a service per class whose id is the fully-qualified class name
+    App\:
+        resource: '../src/'
+
+    # add more service definitions when explicit configuration is needed
+    # please note that last definitions always *replace* previous ones
+
+    App\Interfaces\ProcessRunnerInterface:
+        class: App\Layers\Operative\Process\ProcessRunner
+        shared: false
+
+    _instanceof:
+        App\Interfaces\A2aAgentInterface:
+            tags: [ 'app.a2a_agent' ]
+        App\Interfaces\ClientInterface:
+            tags: [ 'app.mcp_client' ]
+
+    App\Layers\Agentic\Registry\A2aCuratedRegistry:
+        arguments:
+            $agents: !tagged_iterator app.a2a_agent
+
+    App\Registry\McpClientRegistry:
+        arguments:
+            $clientsIterator: !tagged_iterator app.mcp_client
+
+    App\Service\LlmRuntimeConfig:
+        arguments:
+            $defaultEndpoint: '%app.llm_endpoint%'
+            $defaultSupervisorModel: '%app.supervisor_model%'
+            $defaultWorkerModel: '%app.worker_model%'
+
+    App\Interfaces\RuntimeContextStoreInterface: '@App\Runtime\SessionRuntimeContextStore'
+    App\Interfaces\RuntimeValidationPolicyEvaluatorInterface: '@App\Runtime\RuntimeValidationPolicyEvaluator'
+
+    App\Evaluation\ScenarioExecutorInterface: '@App\Evaluation\EvaluationScenarioExecutor'
